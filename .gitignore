@@ -1,0 +1,40 @@
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.dat
+*.txt
+!config/*.psd1
+
+# Logs
+logs/
+*.log
+
+# Credentials and secrets
+*credential*
+*secret*
+*.pfx
+*.key
+*.pem
+.env
+
+# Temp and working files
+temp/
+tmp/
+working/
+archive/
+
+# Downloaded SFTP files
+downloads/
+
+# PowerShell module cache
+PSModules/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
